@@ -10,5 +10,5 @@ echo aws1.s22.env3.tesla.com | ./src/pnk/__main__.py  -i | wc -l
 echo aws1.s22.env3.tesla.com | ./src/pnk/__main__.py  -c | wc -l    
    10007
 ```
-- Justification: `10 x 10 x 100 + 3!` with the same note as above.
+- Justification: `10 x 10 x 100 + 3! = 10006` with the same note as above.
 3. It is recommended to run the script using `-i` first. Use the `-c` flag carefully and try to estimate the `stdout` because massive amount of subdomains are expected.
